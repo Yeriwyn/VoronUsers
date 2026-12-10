@@ -29,5 +29,10 @@ This mod comes in two parts, a fixed mounting plate which anchors to the v0 fram
 4. Insert magnets into the 14 holes on the mounting plate
 5. Using VHB tape, affix clear acrlyic to the panel mount part
 6. Insert magnets into the 14 holes on the panel mount, be sure to match polarity properly!
-7. Re-attach two feet 
+7. Re-attach two feet
 
+## Model preview
+
+![V0 Magnetic Panels model preview](./cad-preview.webp)
+
+*STL mesh preview; separate parts on a studio surface, not an assembled view. Rendered from the published model files; not a print photograph.*
